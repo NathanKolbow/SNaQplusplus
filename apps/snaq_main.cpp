@@ -10,7 +10,7 @@
 #include "snaq.hpp"
 
 #ifndef SNAQPP_VERSION
-#define SNAQPP_VERSION "0.1.0"
+#define SNAQPP_VERSION "1.0.0"
 #endif
 
 int main(int argc, char** argv) {
