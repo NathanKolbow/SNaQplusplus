@@ -28,16 +28,16 @@ jobs:
           - os: ubuntu-22.04
             asset: linux-x86_64
             cmake_args: >-
-              "-DCMAKE_EXE_LINKER_FLAGS=-static-libstdc++ -static-libgcc"
+              '-DCMAKE_EXE_LINKER_FLAGS=-static-libstdc++ -static-libgcc'
           - os: ubuntu-22.04-arm
             asset: linux-arm64
             cmake_args: >-
-              "-DCMAKE_EXE_LINKER_FLAGS=-static-libstdc++ -static-libgcc"
+              '-DCMAKE_EXE_LINKER_FLAGS=-static-libstdc++ -static-libgcc'
           # One universal binary for Apple Silicon and Intel Macs.
           - os: macos-latest
             asset: macos-universal
             cmake_args: >-
-              "-DCMAKE_OSX_ARCHITECTURES=arm64;x86_64" -DCMAKE_OSX_DEPLOYMENT_TARGET=10.15
+              '-DCMAKE_OSX_ARCHITECTURES=arm64;x86_64' -DCMAKE_OSX_DEPLOYMENT_TARGET=10.15
           # Static C runtime, so no Visual C++ redistributable is needed.
           - os: windows-latest
             asset: windows-x86_64
